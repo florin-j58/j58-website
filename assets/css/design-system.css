@@ -330,3 +330,7 @@ html:not(.hc) body { background: var(--ds-cream); }
   html body :is(.hero-title, .product-hero__headline) { margin-bottom: 0 !important; }
   html body :is(.hero-actions, .ph-cta) + :is(p, .ph-sub) { margin-top: 32px !important; }
 }
+
+/* No orange text: the small orange section labels above headings repeat the page title, so they are hidden everywhere */
+html body :is(.eyebrow, .ds-eyebrow, .specs-section__overline, .rh-n) { display: none !important; }
+html body .text-accent { color: inherit !important; }
