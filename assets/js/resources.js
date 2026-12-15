@@ -18,7 +18,7 @@
     { id: 'specs',    type: 'data',     kind: 'page', t: { en: 'Specifications', nl: 'Specificaties', de: 'Spezifikationen' },
       href: { en: 'product/index.html#specifications', nl: 'nl/product.html#specifications', de: 'de/product.html#specifications' } },
     { id: 'brochure', type: 'brochure', kind: 'file', gate: true, t: { en: 'EZER brochure', nl: 'EZER-brochure', de: 'EZER-Broschüre' },
-      langs: { en:{f:'EZER-brochure-en.pdf',v:'Nov 2026',d:'',s:'4.8 MB'}, nl:{f:'EZER-brochure-nl.pdf',v:'Nov 2026',d:'',s:'4.8 MB'}, de:{f:'EZER-brochure-de.pdf',v:'Nov 2026',d:'',s:'4.8 MB'} } },
+      langs: { en:{f:'EZER-brochure-en.pdf',v:'Nov 2026',d:'',s:'5.1 MB'}, nl:{f:'EZER-brochure-nl.pdf',v:'Nov 2026',d:'',s:'5.1 MB'}, de:{f:'EZER-brochure-de.pdf',v:'Nov 2026',d:'',s:'5.1 MB'} } },
     { id: 'guide',    type: 'guide',    kind: 'file', t: { en: 'Fitting & assessment guide', nl: 'Pas- en beoordelingsgids', de: 'Anpass- und Beurteilungsleitfaden' }, langs: {} },
     { id: 'order',    type: 'order',    kind: 'file', t: { en: 'Order form', nl: 'Bestelformulier', de: 'Bestellformular' }, langs: {} },
     { id: 'cookie',   type: 'policy',   kind: 'page', t: { en: 'Cookie policy', nl: 'Cookiebeleid', de: 'Cookie-Richtlinie' },
