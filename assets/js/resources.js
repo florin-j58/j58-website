@@ -1,5 +1,5 @@
 /* J58 resource library. Edit ONLY the DOCS list below to add or change documents.
-   PDFs live in assets/docs/ and are named  <name>-<lang>.pdf  (lang = en, nl or de).
+   PDFs live in assets/docs/ and are named  <name>-<lang>.pdf  (lang = en, nl, de or fr).
    To publish a PDF: copy it into assets/docs/ and add  en:{f:'file.pdf',v:'v1.0',d:'Nov 2026',s:'4.2 MB'}  (v, d, s are optional). */
 (function () {
   var root = document.getElementById('rl2root'); if (!root) return;
@@ -14,7 +14,7 @@
     { id: 'v-channel', type: 'video', kind: 'link', t: { en: 'Official how-to videos and playlists', nl: 'Officiële how-to-video\'s en afspeellijsten', de: 'Offizielle How-to-Videos und Playlists' },
       url: 'https://www.youtube.com/@J58EU' },
     { id: 'manual',   type: 'manual',   kind: 'file', t: { en: 'User manual', nl: 'Gebruikershandleiding', de: 'Benutzerhandbuch' },
-      langs: { /* en:{f:'ezer-user-manual-en.pdf',v:'v1.0',d:'Nov 2026',s:'4.2 MB'}, nl:{...}, de:{...} */ } },
+      langs: { en:{f:'EZER-user-manual-en.pdf',v:'Mar 2026',d:'',s:'4.0 MB'}, nl:{f:'EZER-user-manual-nl.pdf',v:'Mar 2026',d:'',s:'3.9 MB'}, de:{f:'EZER-user-manual-de.pdf',v:'Mar 2026',d:'',s:'4.0 MB'}, fr:{f:'EZER-user-manual-fr.pdf',v:'Mar 2026',d:'',s:'4.1 MB'} } },
     { id: 'specs',    type: 'data',     kind: 'page', t: { en: 'Specifications', nl: 'Specificaties', de: 'Spezifikationen' },
       href: { en: 'product/index.html#specifications', nl: 'nl/product.html#specifications', de: 'de/product.html#specifications' } },
     { id: 'brochure', type: 'brochure', kind: 'file', gate: true, t: { en: 'EZER brochure', nl: 'EZER-brochure', de: 'EZER-Broschüre' },
@@ -34,15 +34,15 @@
   var S = {
     en: { h: 'Resource library', intro: 'Manuals, specifications, brochures, guides and our policies in one place.', search: 'Search resources', filter: 'Filter', ft: 'Resource type', none: 'No resources match your search.',
       types: { video: 'Tutorial video', manual: 'Manual', data: 'Product data', brochure: 'Brochure', guide: 'Guide', order: 'Order form', policy: 'Policy' },
-      watch: 'Watch on YouTube', dl: 'View and download', open: 'View', soon: 'Coming soon', fb: 'Not available in English yet.', fb2: 'Not available in %L% yet. Showing %F%.', soonTip: 'Coming soon', ln: { en: 'English', nl: 'Dutch', de: 'German' }, pick: 'Language' },
+      watch: 'Watch on YouTube', dl: 'View and download', open: 'View', soon: 'Coming soon', fb: 'Not available in English yet.', fb2: 'Not available in %L% yet. Showing %F%.', soonTip: 'Coming soon', ln: { en: 'English', nl: 'Dutch', de: 'German', fr: 'French' }, pick: 'Language' },
     nl: { h: 'Bronnenbibliotheek', intro: 'Handleidingen, specificaties, brochures, gidsen en ons beleid op één plek.', search: 'Zoek in bronnen', filter: 'Filter', ft: 'Soort bron', none: 'Geen bronnen gevonden.',
       types: { video: 'Tutorialvideo', manual: 'Handleiding', data: 'Productgegevens', brochure: 'Brochure', guide: 'Gids', order: 'Bestelformulier', policy: 'Beleid' },
-      watch: 'Bekijken op YouTube', dl: 'Bekijken en downloaden', open: 'Bekijken', soon: 'Binnenkort beschikbaar', fb2: 'Nog niet beschikbaar in %L%. We tonen %F%.', soonTip: 'Binnenkort beschikbaar', ln: { en: 'Engels', nl: 'Nederlands', de: 'Duits' }, pick: 'Taal' },
+      watch: 'Bekijken op YouTube', dl: 'Bekijken en downloaden', open: 'Bekijken', soon: 'Binnenkort beschikbaar', fb2: 'Nog niet beschikbaar in %L%. We tonen %F%.', soonTip: 'Binnenkort beschikbaar', ln: { en: 'Engels', nl: 'Nederlands', de: 'Duits', fr: 'Frans' }, pick: 'Taal' },
     de: { h: 'Ressourcen-Bibliothek', intro: 'Handbücher, Spezifikationen, Broschüren, Leitfäden und unsere Richtlinien an einem Ort.', search: 'Ressourcen durchsuchen', filter: 'Filter', ft: 'Art der Ressource', none: 'Keine Ressourcen gefunden.',
       types: { video: 'Tutorial-Video', manual: 'Handbuch', data: 'Produktdaten', brochure: 'Broschüre', guide: 'Leitfaden', order: 'Bestellformular', policy: 'Richtlinie' },
-      watch: 'Auf YouTube ansehen', dl: 'Ansehen und herunterladen', open: 'Ansehen', soon: 'Demnächst verfügbar', fb2: 'Noch nicht auf %L% verfügbar. Angezeigt wird %F%.', soonTip: 'Demnächst verfügbar', ln: { en: 'Englisch', nl: 'Niederländisch', de: 'Deutsch' }, pick: 'Sprache' }
+      watch: 'Auf YouTube ansehen', dl: 'Ansehen und herunterladen', open: 'Ansehen', soon: 'Demnächst verfügbar', fb2: 'Noch nicht auf %L% verfügbar. Angezeigt wird %F%.', soonTip: 'Demnächst verfügbar', ln: { en: 'Englisch', nl: 'Niederländisch', de: 'Deutsch', fr: 'Französisch' }, pick: 'Sprache' }
   }[LANG];
-  var LN2 = { en: { en: 'English', nl: 'Dutch', de: 'German' }, nl: { en: 'het Engels', nl: 'het Nederlands', de: 'het Duits' }, de: { en: 'Englisch', nl: 'Niederländisch', de: 'Deutsch' } };
+  var LN2 = { en: { en: 'English', nl: 'Dutch', de: 'German', fr: 'French' }, nl: { en: 'het Engels', nl: 'het Nederlands', de: 'het Duits', fr: 'het Frans' }, de: { en: 'Englisch', nl: 'Niederländisch', de: 'Deutsch', fr: 'Französisch' } };
   var ORDER = ['video', 'manual', 'data', 'brochure', 'guide', 'order', 'policy'];
   function esc(x) { return String(x).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;'); }
 
@@ -73,7 +73,7 @@
       function paint() {
         var o = sel && d.langs[sel], note = '';
         if (sel && sel !== wanted && !have(wanted)) note = S.fb2.replace('%L%', LN2[LANG][wanted]).replace('%F%', LN2[LANG][sel]);
-        var chips = ['en', 'nl', 'de'].map(function (l) { return '<button type="button" class="rl2-c" data-l="' + l + '" aria-pressed="' + (l === sel || (!sel && l === wanted)) + '"' + (have(l) ? '' : ' disabled title="' + esc(S.soonTip) + '"') + ' aria-label="' + esc(S.pick + ': ' + S.ln[l]) + '">' + l.toUpperCase() + '</button>'; }).join('');
+        var chips = (have('fr') ? ['en', 'nl', 'de', 'fr'] : ['en', 'nl', 'de']).map(function (l) { return '<button type="button" class="rl2-c" data-l="' + l + '" aria-pressed="' + (l === sel || (!sel && l === wanted)) + '"' + (have(l) ? '' : ' disabled title="' + esc(S.soonTip) + '"') + ' aria-label="' + esc(S.pick + ': ' + S.ln[l]) + '">' + l.toUpperCase() + '</button>'; }).join('');
         var btn = o ? '<a class="rl2-b" href="' + esc(DOCDIR + o.f) + '" target="_blank" rel="noopener" download' + (d.gate ? ' data-gate="' + esc(DOCDIR + o.f) + '" data-gl="' + sel + '"' : '') + '>' + esc(S.dl) + '</a>' : '<a class="rl2-b off" href="#" data-coming-soon>' + esc(S.soon) + '</a>';
         row.innerHTML = '<div><b>' + esc(d.t[LANG]) + '</b><span class="rl2-m">' + esc(S.types[d.type]) + (o ? ' · ' + esc(meta(o)) : '') + '</span>' + (note ? '<span class="rl2-n">' + esc(note) + '</span>' : '') + '</div><div class="rl2-lg" role="group" aria-label="' + esc(S.pick) + '">' + chips + '</div>' + btn;
         [].forEach.call(row.querySelectorAll('.rl2-c:not([disabled])'), function (c) { c.addEventListener('click', function () { sel = c.getAttribute('data-l'); paint(); }); });
